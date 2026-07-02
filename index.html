@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>one nanosecond</title>
+<meta name="description" content="A page where 1 pixel = 1 nanosecond. Scroll from a CPU cycle to a REST API call and feel nine orders of magnitude of latency.">
+<meta property="og:title" content="one nanosecond">
+<meta property="og:description" content="1 pixel = 1 nanosecond. A REST API call is 50 kilometers down this page.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,500;1,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=2">
+</head>
+<body>
+  <div id="stage" aria-label="latency timeline, scroll to descend">
+    <div id="ruler"></div>
+    <div id="line"></div>
+    <div id="world"></div>
+  </div>
+
+  <header id="hud" aria-live="off">
+    <div class="hud-row"><span class="hud-k">depth</span><span class="hud-v" id="hud-time">0 ns</span></div>
+    <div class="hud-row"><span class="hud-k">scrolled</span><span class="hud-v" id="hud-px">0 px</span></div>
+    <div class="hud-row"><span class="hud-k">light went</span><span class="hud-v" id="hud-light">0 m</span></div>
+    <div class="hud-row hud-warp" id="hud-warp" hidden><span class="hud-k">warp</span><span class="hud-v">&times;1000</span></div>
+  </header>
+
+  <div id="void-caption" hidden>
+    <span id="void-text"></span>
+  </div>
+
+  <div id="travel">
+    <button id="travel-btn" type="button" hidden>fast travel</button>
+    <nav id="travel-panel" hidden aria-label="fast travel destinations"></nav>
+  </div>
+
+  <div id="toast" hidden></div>
+
+  <div id="hint">scroll &darr; &nbsp;&middot;&nbsp; hold shift to warp &times;1000</div>
+
+<script src="js/milestones.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
