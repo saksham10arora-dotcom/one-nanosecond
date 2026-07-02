@@ -13,7 +13,7 @@ const MILESTONES = [
     ns: 1, side: "r", shift: 111, compact: true,
     label: "L1 cache hit",
     detail: "1 ns. The data was already in the core's pocket.",
-    source: "Norvig / Gregg latency tables: ~0.5–1 ns."
+    source: "Norvig / Gregg latency tables: ~0.5-1 ns."
   },
   {
     ns: 3, side: "r", shift: 181, compact: true,
@@ -25,7 +25,7 @@ const MILESTONES = [
     ns: 4, side: "r", shift: 252, compact: true,
     label: "L2 cache hit",
     detail: "4 ns. One drawer further from the desk.",
-    source: "Modern x86: ~12–14 cycles."
+    source: "Modern x86: ~12-14 cycles."
   },
   {
     ns: 12, side: "r", shift: 322, compact: true,
@@ -55,19 +55,19 @@ const MILESTONES = [
     ns: 2000, side: "r", shift: 0,
     label: "compress 1 KB (Snappy)",
     detail: "2 µs. Cheaper than sending it uncompressed, almost always.",
-    source: "Norvig table (updated): ~2–3 µs."
+    source: "Norvig table (updated): ~2-3 µs."
   },
   {
     ns: 5000, side: "l", shift: 0,
     label: "OS context switch",
     detail: "5 µs. The kernel put one program to sleep and woke another. This is why thread pools exist.",
-    source: "lmbench / Gregg: ~3–10 µs including cache pollution."
+    source: "lmbench / Gregg: ~3-10 µs including cache pollution."
   },
   {
     ns: 100000, side: "r", shift: 0,
     label: "NVMe SSD random read",
-    detail: "100 µs. “Fast storage.” You have scrolled 30 meters of CPU time to reach it.",
-    source: "Gregg / vendor specs: ~20–100 µs for a 4 KB random read at low queue depth."
+    detail: "100 µs. “Fast storage.” It sits 26 meters of scrolling below the CPU.",
+    source: "Gregg / vendor specs: ~20-100 µs for a 4 KB random read at low queue depth."
   },
   {
     ns: 500000, side: "l", shift: 0,
@@ -79,7 +79,7 @@ const MILESTONES = [
     ns: 3000000, side: "r", shift: 0,
     label: "same-city network round trip",
     detail: "3 ms. Two machines in one city said hello. A million CPU cycles each, spent waiting.",
-    source: "Typical metro RTT: 1–5 ms."
+    source: "Typical metro RTT: 1-5 ms."
   },
   {
     ns: 10000000, side: "l", shift: 0,
@@ -97,19 +97,19 @@ const MILESTONES = [
     ns: 70000000, side: "l", shift: 0,
     label: "transatlantic round trip",
     detail: "70 ms. New York to London and back, near the physical limit of glass fiber.",
-    source: "~5,600 km each way; light in fiber travels at ~2/3 c. Measured RTTs: 65–75 ms."
+    source: "~5,600 km each way; light in fiber travels at ~2/3 c. Measured RTTs: 65-75 ms."
   },
   {
     ns: 150000000, side: "r", shift: 0,
     label: "a human blink",
-    detail: "150 ms. Your body's fastest reflex. On this page it is a two-minute scroll.",
-    source: "Blink duration: ~100–400 ms (physiology literature)."
+    detail: "150 ms. Your body's fastest reflex. On this page it is a 40 kilometer scroll.",
+    source: "Blink duration: ~100-400 ms (physiology literature)."
   },
   {
     ns: 200000000, side: "l", shift: 0,
     label: "a REST API call",
     detail: "200 ms. A typical public API response. From the top of this page: 50 kilometers of scrolling. Software waits like this constantly, and mostly nobody asks why.",
-    source: "Typical p50 for public HTTP APIs over the open internet: 100–300 ms."
+    source: "Typical p50 for public HTTP APIs over the open internet: 100-300 ms."
   },
   {
     ns: 250000000, side: "r", shift: 0,
